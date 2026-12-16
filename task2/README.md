@@ -172,3 +172,7 @@ $$
   2. **显存容量压力**：KV Cache 显存占用随上下文长度和并发数近似线性增长，限制并发能力甚至导致 OOM。
   3. **Decode 显存带宽压力**：每生成新 Token 都需读取不断变长的历史 KV Cache，带宽压力增大，拖慢生成速度。
   - **常见缓解手段**：检索结果重排序、上下文压缩、前缀缓存（Prefix Cache）、KV Cache 量化以及高效显存管理。
+
+---
+
+> 说明：文中部分原理配图引自 [Datawhale zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang)，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议，仅作个人学习记录。
